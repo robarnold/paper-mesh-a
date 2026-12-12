@@ -16,7 +16,7 @@ png = "0.18"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 axum = { version = "=0.8.9", default-features = false, features = ["http1", "tokio"] }
-tokio = { version = "=1.54.1", features = ["rt", "macros", "net", "time"] }
+tokio = { version = "=1.54.2", features = ["rt", "macros", "net", "time"] }
 
 [dev-dependencies]
 paper-mesh-bq25896 = { path = "../crates/bq25896" }
